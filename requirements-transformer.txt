@@ -1,0 +1,3 @@
+# Optional deep-learning dependencies for the isolated FT-Transformer experiment.
+# Install this file in addition to requirements.txt.
+torch>=2.2,<3
